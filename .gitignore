@@ -4,3 +4,10 @@ __pycache__/
 
 outputs/
 
+exercises/
+
+test.py
+
+main.py
+
+.env
